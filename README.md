@@ -23,3 +23,7 @@ Site do mod Villager's Kingdom, feito por um brasileiro. O link de apoio fica em
 - Jersey 15, DotGothic16, Noto Sans SC and Noto Sans Devanagari fonts, SIL Open Font License.
 
 NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
+
+## More mods block
+
+Keep `<script src="https://the-steel-soul.github.io/kit/more.js" defer></script>` in the head of every page. It shows the other mods before the footer. Texts and links live only in `kit/more.js`, in the main site repository.
