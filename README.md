@@ -3,13 +3,14 @@
 Website of a Minecraft mod made in Brazil: turn villagers into workers, soldiers and a whole kingdom.
 
 **Site:** https://the-steel-soul.github.io/villagers-kingdom/
-**Support the creator:** https://www.patreon.com/the_steel_soul
+**All mods:** https://the-steel-soul.github.io/
+**Support on Patreon:** https://www.patreon.com/the_steel_soul
 
 The mod is in development and cannot be downloaded yet.
 
 ## Languages
 
-English (default), Português, Español, 中文, Deutsch, Français, 日本語, हिन्दी. The texts live in `lang/`. Found a bad translation? Open an issue.
+English (default), Português, Español, 中文, Deutsch, Français, 日本語, हिन्दी. Each one has its own folder (`/pt/`, `/es/`...) and the texts live in `lang/`. Found a bad translation? Open an issue.
 
 ## Em português
 

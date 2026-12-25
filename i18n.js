@@ -1,4 +1,4 @@
-// Idiomas do site. Abre sempre em inglês; só muda quando a pessoa escolhe. O texto nasce em português e é trocado na tela pelo dicionário de lang/*.json
+// Idiomas do site. A raiz é inglês e cada outro idioma tem a sua pasta (/pt/, /es/...). O texto nasce em português e é trocado na tela pelo dicionário de lang/*.json
 {
 const NOMES = { en: 'English', 'pt-BR': 'Português', es: 'Español', zh: '中文', de: 'Deutsch', fr: 'Français', ja: '日本語', hi: 'हिन्दी' };
 const PREF = { // começo da frase + termo
@@ -28,11 +28,11 @@ function traduz(raiz = document.body) {
   while (w.nextNode()) { const n = w.currentNode, o = orig.get(n), pt = o && o[1] === n.data ? o[0] : n.data, t = T1(pt); if (n.data !== t) n.data = t; orig.set(n, [pt, t]); }
   for (const e of raiz.querySelectorAll('[aria-label],img[alt]')) { if (e.closest('[translate=no]')) continue; const g = atrs.get(e) || {}; for (const a of ['aria-label', 'alt']) { const v = e.getAttribute(a); if (!v) continue; const pt = g[a] && g[a][1] === v ? g[a][0] : v, t = T1(pt); if (t !== v) e.setAttribute(a, t); g[a] = [pt, t]; } atrs.set(e, g); }
 }
-async function mudar(l, salva = 1) {
-  if (!NOMES[l]) l = 'en'; if (l !== 'pt-BR') { let d; try { d = await (await fetch('lang/' + l + '.json')).json(); } catch { document.documentElement.classList.remove('espera'); return; } D = d; DL = {}; for (const k in D) DL[k.toLowerCase()] ??= D[k]; K = ORD.indexOf(l); } else D = null;
-  L = l; memo.clear(); document.documentElement.lang = l === 'zh' ? 'zh-Hans' : l; if (salva) { try { localStorage.setItem('vk-idioma', l); } catch {} const u = new URL(location.href); u.searchParams.set('lang', l); history.replaceState(null, '', u); }
-  const s = document.getElementById('idioma'); if (s) s.value = l; document.title = "Steel Soul: Villager's Kingdom" + ' | ' + T1('Um mod de Minecraft feito no Brasil.').replace(/[.。।]$/, ''); traduz(); document.documentElement.classList.remove('espera');
+const PASTA = { 'pt-BR': 'pt' }, pasta = (l) => l === 'en' ? '' : (PASTA[l] || l) + '/';
+async function mudar(l) { // carrega o idioma da página atual
+  if (l !== 'pt-BR') { let d; try { d = await (await fetch(RAIZ + 'lang/' + l + '.json')).json(); } catch { document.documentElement.classList.remove('espera'); return; } D = d; DL = {}; for (const k in D) DL[k.toLowerCase()] ??= D[k]; K = ORD.indexOf(l); }
+  L = l; const s = document.getElementById('idioma'); if (s) s.value = l; traduz(); document.documentElement.classList.remove('espera');
 }
-const primeiro = () => { const q = new URLSearchParams(location.search).get('lang'); if (NOMES[q]) return q; try { const g = localStorage.getItem('vk-idioma'); if (NOMES[g]) return g; } catch {} return 'en'; };
-self.I18N = { T: T1, traduz, mudar, primeiro, NOMES, falta, get lang() { return L; } };
+const ir = (l) => { location.href = (RAIZ || './') + pasta(l) + location.hash; }; // cada idioma tem a sua pasta
+self.I18N = { T: T1, traduz, mudar, ir, NOMES, falta, get lang() { return L; } };
 }
