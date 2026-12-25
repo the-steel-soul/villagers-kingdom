@@ -1,5 +1,5 @@
 {
-const $ = (i) => document.getElementById(i), ABAS = ['inicio', 'animacoes', 'telas', 'sons', 'vila', 'exercito', 'precos', 'rankings', 'invasoes', 'territorio', 'cerco', 'estruturas', 'reino', 'tudo'], feito = {};
+const $ = (i) => document.getElementById(i), ABAS = ['inicio', 'animacoes', 'telas', 'sons', 'vila', 'regras', 'receitas', 'exercito', 'precos', 'rankings', 'invasoes', 'territorio', 'cerco', 'estruturas', 'reino', 'tudo'], feito = {};
 const V = { tnv: 0, enc: 'paladino', earm: '', atr: 0, tp: 'Todos', ts: 'Todas', cal: { farmer: 1, courier: 1, s0: 4 } };
 const ROM = ['Recruta', 'Veterano', 'Elite'];
 const quadro = (t, c, s = '') => `<section class="pn"><h2>${t}${s ? tag(s) : ''}</h2>${c}</section>`;
@@ -39,6 +39,8 @@ const PAG = {
     + `<div class="par">${quadro('Com os outros Steel Soul', `<ul class="lis">${INTEG.map(([a, b]) => `<li><b>${a}</b><span>${b}</span></li>`).join('')}</ul><p class="nota">Sozinho já funciona. Os outros só somam.</p>`, 'd')}${quadro('Versões', `<ul class="lis">${VERS.map(([a, b]) => `<li><b>${a}</b><span>${b}</span></li>`).join('')}</ul>`, 'd')}</div>`
     ,
   sons: () => sonsHTML(),
+  receitas: () => receitasHTML(),
+  regras: () => regrasHTML(),
   tudo: () => { const F = TUDO.filter((x) => (V.tp === 'Todos' || x[0] === V.tp) && (V.ts === 'Todas' || SIT[x[3]] === V.ts)), q = (s) => TUDO.filter((x) => x[3] === s).length;
     return quadro(`${TUDO.length} funções do mod`, `<p>Tudo o que está no plano do mod.</p><div class="fila">${['Todos', 'Vila', 'Exército', 'Invasões', 'Território', 'Cerco', 'Estruturas', 'Reino'].map((x) => btn(x, 'v|tp|' + x, V.tp === x)).join('')}</div><ul class="tudo">${F.map((x) => `<li><span><b>${x[1]}</b>${x[2]}</span>${btn('Ver', x[4] === 'telas' ? 'tela|' + x[5] : 'aba|' + x[4], undefined, `aria-label="Ver ${x[1]}"`)}</li>`).join('') || '<li>Nada com esse filtro.</li>'}</ul>`); }
 };

@@ -117,6 +117,8 @@ table{border-collapse:collapse;width:100%}th{text-align:left;font-weight:400;col
 .v3 .col{align-content:start}.vis3{height:300px;background:var(--sky,#a8cbea);box-shadow:0 0 0 3px #000;overflow:hidden;position:relative}.cv3{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}.v3{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}.v3>div:first-child{display:grid;gap:10px;align-content:start;grid-template-columns:minmax(0,1fr)}
 .px{width:32px;height:32px;image-rendering:pixelated;vertical-align:middle}button .px{width:26px;height:26px;margin-right:7px}.munl{display:flex;gap:7px;align-items:center;flex-wrap:wrap}.munt li{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 0;border-top:2px solid #a2a2a2}.munt li:first-child{border:0}.munt b{display:block}.lis .cor,td .cor{margin-right:8px}.ord li{align-items:center}.niv small{display:block;color:#454545;font-size:19px}.prio li{grid-template-columns:26px 92px minmax(0,1fr)!important;align-items:center}.pf{height:96px;display:grid;place-items:center;background:#8b8b8b;box-shadow:inset 2px 2px 0 #373737,inset -2px -2px 0 #fff;overflow:hidden}.pf .foto{height:96px;width:auto}.estado{padding:9px 12px;color:#fff;max-width:none!important}.estado.bom{background:#2f5a26}.estado.ruim{background:#7a2620}.vago{color:#d8d8d0;padding:90px 0}.placar b{overflow-wrap:anywhere}
 .sons span{overflow-wrap:anywhere;font-size:18px}.sons li{min-width:0}
+.recs{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}.recs .pn{display:flex;flex-direction:column;gap:10px}.recs p{margin:0}.banc{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.g3{display:grid;grid-template-columns:repeat(3,44px)}.seta{width:0;height:0;border:13px solid transparent;border-left:20px solid #6a6a6a;border-right:0;position:relative;margin-left:16px}.seta::before{content:'';position:absolute;right:20px;top:-5px;width:16px;height:10px;background:#6a6a6a}.res .sl{width:64px;height:64px}.res .px,.res .ic{transform:scale(1.4)}
+.ing{list-style:none;margin:0;padding:0;display:grid;gap:4px}.ing li{display:grid;grid-template-columns:44px 2ch minmax(0,1fr);gap:9px;align-items:center}.fluxo.tres{grid-template-columns:repeat(3,minmax(0,1fr))}.rola{overflow-x:auto}.toque{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#212121;color:#fff;border:3px solid #000;box-shadow:inset 2px 2px 0 #555;padding:10px 12px;margin-top:10px;max-width:640px}.toque span:nth-child(2){flex:1;min-width:180px}.toque b{display:block;color:#ffd35a}
 .espera body{visibility:hidden}[role=tabpanel]{scroll-margin-top:112px}#barra{position:sticky;top:0;z-index:6;height:56px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#12151f;color:#f3ecd9;padding:4px 12px}#barra .marca{display:none}#barra .feito{margin:0;display:flex;align-items:center;font-size:20px;line-height:1.05}#barra .bra{flex:none}#abas{top:56px!important}#palco{top:112px!important}#menu{top:128px!important}.marca{color:#ffd35a;text-decoration:none;font-size:24px;line-height:1.05}#abas{background:#12151f!important}
 #idioma{font:inherit;min-height:44px;padding:4px 8px;background:#2a2c3d;color:#fff;border:0;box-shadow:inset 3px 3px 0 #5a5d78,inset -3px -3px 0 #171923}#idioma:focus-visible,.bot:focus-visible,.marca:focus-visible{outline:3px solid #90f54a;outline-offset:2px}
 .bot{display:inline-flex;align-items:center;min-height:44px;padding:4px 16px;color:#fff;text-decoration:none;text-shadow:2px 2px 0 #22242f;background:#4a4d63;border:2px solid #000;box-shadow:inset 3px 3px 0 #8b8fb0,inset -3px -3px 0 #2c2e3d}.bot:hover{background:#5f6fa3}button.verde{background:#90f54a;color:#13230a;text-shadow:none;box-shadow:inset 3px 3px 0 #d3ffae,inset -3px -3px 0 #4c9a1d}button.verde:hover{background:#a8ff68}
@@ -131,7 +133,7 @@ table{border-collapse:collapse;width:100%}th{text-align:left;font-weight:400;col
 @media(min-width:760px){.duas{grid-template-columns:250px minmax(0,1fr);gap:22px}.duas.meio{grid-template-columns:1fr 1fr}.pn{padding:22px 24px}.equip{grid-template-columns:auto 230px auto minmax(0,1fr);gap:18px;justify-content:start}.equip>div:last-child{grid-column:auto;display:grid!important;justify-items:start;justify-content:start}
 #telas:not([hidden]){grid-template-columns:230px minmax(0,1fr)}#menu{display:grid;overflow:visible;position:sticky;top:72px}#menu button{text-align:left}.hud{height:400px}
 .rank li{grid-template-columns:26px 58px 150px minmax(0,1fr) 30px}.moldura .foto{height:270px}}
-</style><header id="barra"></header><nav id="abas" role="tablist" aria-label="Partes do mod"><button type="button" role="tab" id="ab-inicio" aria-controls="inicio" aria-selected="true">Início</button><button type="button" role="tab" id="ab-animacoes" aria-controls="animacoes" aria-selected="false">Animações</button><button type="button" role="tab" id="ab-telas" aria-controls="telas" aria-selected="false">Telas</button><button type="button" role="tab" id="ab-sons" aria-controls="sons" aria-selected="false">Sons</button><button type="button" role="tab" id="ab-vila" aria-controls="vila" aria-selected="false">Vila</button><button type="button" role="tab" id="ab-exercito" aria-controls="exercito" aria-selected="false">Exército</button><button type="button" role="tab" id="ab-precos" aria-controls="precos" aria-selected="false">Preços</button><button type="button" role="tab" id="ab-rankings" aria-controls="rankings" aria-selected="false">Rankings</button><button type="button" role="tab" id="ab-invasoes" aria-controls="invasoes" aria-selected="false">Invasões</button><button type="button" role="tab" id="ab-territorio" aria-controls="territorio" aria-selected="false">Território</button><button type="button" role="tab" id="ab-cerco" aria-controls="cerco" aria-selected="false">Cerco</button><button type="button" role="tab" id="ab-estruturas" aria-controls="estruturas" aria-selected="false">Estruturas</button><button type="button" role="tab" id="ab-reino" aria-controls="reino" aria-selected="false">Reino</button><button type="button" role="tab" id="ab-tudo" aria-controls="tudo" aria-selected="false">Tudo</button></nav>
+</style><header id="barra"></header><nav id="abas" role="tablist" aria-label="Partes do mod"><button type="button" role="tab" id="ab-inicio" aria-controls="inicio" aria-selected="true">Início</button><button type="button" role="tab" id="ab-animacoes" aria-controls="animacoes" aria-selected="false">Animações</button><button type="button" role="tab" id="ab-telas" aria-controls="telas" aria-selected="false">Telas</button><button type="button" role="tab" id="ab-sons" aria-controls="sons" aria-selected="false">Sons</button><button type="button" role="tab" id="ab-vila" aria-controls="vila" aria-selected="false">Vila</button><button type="button" role="tab" id="ab-regras" aria-controls="regras" aria-selected="false">Regras</button><button type="button" role="tab" id="ab-receitas" aria-controls="receitas" aria-selected="false">Receitas</button><button type="button" role="tab" id="ab-exercito" aria-controls="exercito" aria-selected="false">Exército</button><button type="button" role="tab" id="ab-precos" aria-controls="precos" aria-selected="false">Preços</button><button type="button" role="tab" id="ab-rankings" aria-controls="rankings" aria-selected="false">Rankings</button><button type="button" role="tab" id="ab-invasoes" aria-controls="invasoes" aria-selected="false">Invasões</button><button type="button" role="tab" id="ab-territorio" aria-controls="territorio" aria-selected="false">Território</button><button type="button" role="tab" id="ab-cerco" aria-controls="cerco" aria-selected="false">Cerco</button><button type="button" role="tab" id="ab-estruturas" aria-controls="estruturas" aria-selected="false">Estruturas</button><button type="button" role="tab" id="ab-reino" aria-controls="reino" aria-selected="false">Reino</button><button type="button" role="tab" id="ab-tudo" aria-controls="tudo" aria-selected="false">Tudo</button></nav>
 <main>
 
 <style>
@@ -199,6 +201,8 @@ table{border-collapse:collapse;width:100%}th{text-align:left;font-weight:400;col
 <div id="telas" role="tabpanel" aria-labelledby="ab-telas" hidden><div id="menu"></div><div id="tela"></div></div>
 <div id="sons" role="tabpanel" aria-labelledby="ab-sons" hidden></div>
 <div id="vila" role="tabpanel" aria-labelledby="ab-vila" hidden></div>
+<div id="regras" role="tabpanel" aria-labelledby="ab-regras" hidden></div>
+<div id="receitas" role="tabpanel" aria-labelledby="ab-receitas" hidden></div>
 <div id="exercito" role="tabpanel" aria-labelledby="ab-exercito" hidden></div>
 <div id="precos" role="tabpanel" aria-labelledby="ab-precos" hidden></div>
 <div id="rankings" role="tabpanel" aria-labelledby="ab-rankings" hidden></div>
@@ -211,28 +215,29 @@ table{border-collapse:collapse;width:100%}th{text-align:left;font-weight:400;col
 </main>
 <footer id="rodape"></footer>
 <script>self.LINGUA = 'en'; self.RAIZ = ''; const q = new URLSearchParams(location.search).get('lang'), p = { 'pt-BR': 'pt' }[q] || q; if (/^(pt|es|zh|de|fr|ja|hi)$/.test(p)) location.replace('./' + p + '/' + location.hash);</script>
-<script src="three.min.js?v=12251449"></script>
-<script src="config.js?v=12251449"></script>
-<script src="i18n.js?v=12251449"></script>
-<script src="pintura.js?v=12251449"></script>
-<script src="pecas.js?v=12251449"></script>
-<script src="bandeira.js?v=12251449"></script>
-<script src="elenco.js?v=12251449"></script>
-<script src="montarias.js?v=12251449"></script>
-<script src="efeitos.js?v=12251449"></script>
-<script src="animacao.js?v=12251449"></script>
-<script src="dados.js?v=12251449"></script>
-<script src="telas.js?v=12251449"></script>
-<script src="territorio.js?v=12251449"></script>
-<script src="estruturas.js?v=12251449"></script>
-<script src="cerco.js?v=12251449"></script>
-<script src="vista.js?v=12251449"></script>
-<script src="planos.js?v=12251449"></script>
-<script src="sons.js?v=12251449"></script>
-<script src="som.js?v=12251449"></script>
-<script src="inicio.js?v=12251449"></script>
-<script src="app.js?v=12251449"></script>
-<script src="central.js?v=12251449"></script>
+<script src="three.min.js?v=12251813"></script>
+<script src="config.js?v=12251813"></script>
+<script src="i18n.js?v=12251813"></script>
+<script src="pintura.js?v=12251813"></script>
+<script src="pecas.js?v=12251813"></script>
+<script src="bandeira.js?v=12251813"></script>
+<script src="elenco.js?v=12251813"></script>
+<script src="montarias.js?v=12251813"></script>
+<script src="efeitos.js?v=12251813"></script>
+<script src="animacao.js?v=12251813"></script>
+<script src="dados.js?v=12251813"></script>
+<script src="telas.js?v=12251813"></script>
+<script src="territorio.js?v=12251813"></script>
+<script src="estruturas.js?v=12251813"></script>
+<script src="cerco.js?v=12251813"></script>
+<script src="vista.js?v=12251813"></script>
+<script src="planos.js?v=12251813"></script>
+<script src="receitas.js?v=12251813"></script>
+<script src="sons.js?v=12251813"></script>
+<script src="som.js?v=12251813"></script>
+<script src="inicio.js?v=12251813"></script>
+<script src="app.js?v=12251813"></script>
+<script src="central.js?v=12251813"></script>
 <script>I18N.mudar(LINGUA);</script>
 </body>
 </html>
