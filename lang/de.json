@@ -1162,15 +1162,8 @@
 "Entrar no Discord": "Zum Discord",
 "Todos os mods do The Steel Soul": "Alle Mods von The Steel Soul",
 "Sons": "Sounds",
-"Sons do mod": "Sounds des Mods",
-"Com o som ligado, as animações, as telas e a balista também tocam.": "Mit Ton klingen auch Animationen, Bildschirme und Balliste.",
-"Som ligado": "Ton an",
-"Ligar o som": "Ton einschalten",
-"Volume": "Lautstärke",
-"Ouvir o grupo": "Gruppe anhören",
 "Parar": "Stopp",
 "Golpes, magia, vozes, trabalho e cerco": "Schläge, Magie, Stimmen, Arbeit und Belagerung",
-"Ouça os sons": "Hör dir die Sounds an",
 "Golpes": "Schläge",
 "Tocam no combate, no tempo exato de cada golpe.": "Sie erklingen im Kampf, genau zu jedem Schlag.",
 "Espadão": "Zweihänder",
@@ -1330,8 +1323,7 @@
 "Fogueira": "Lagerfeuer",
 "Salão do castelo": "Burgsaal",
 "curado": "geheilt",
-"# sons. No jogo, o mod usa os sons do próprio Minecraft, com o nome em cada botão.": "# Sounds. Im Spiel nutzt der Mod Minecrafts eigene Sounds, der Name steht auf jeder Taste.",
-"Aqui no navegador toca uma prévia nossa, parecida.": "Hier im Browser hörst du eine ähnliche, eigene Vorschau.",
 "Sons do Minecraft": "Minecraft-Sounds",
-"Golpes, magias, vozes, trompas e balista, tocando junto com as animações.": "Schläge, Zauber, Stimmen, Hörner und Balliste, passend zu den Animationen."
+"# momentos com som. O mod usa só os sons que o jogo já tem.": "# Momente mit Ton. Der Mod nutzt nur Sounds, die das Spiel schon hat.",
+"Golpes, magia, vozes, trabalho e cerco, tudo com os sons do próprio jogo.": "Schläge, Magie, Stimmen, Arbeit und Belagerung, alles mit den Sounds des Spiels."
 }

@@ -1162,15 +1162,8 @@
 "Entrar no Discord": "Discord से जुड़ें",
 "Todos os mods do The Steel Soul": "The Steel Soul के सभी मॉड",
 "Sons": "ध्वनियाँ",
-"Sons do mod": "मॉड की ध्वनियाँ",
-"Com o som ligado, as animações, as telas e a balista também tocam.": "ध्वनि चालू होने पर एनिमेशन, स्क्रीन और बैलिस्टा भी बजते हैं।",
-"Som ligado": "ध्वनि चालू",
-"Ligar o som": "ध्वनि चालू करें",
-"Volume": "आवाज़",
-"Ouvir o grupo": "पूरा समूह सुनें",
 "Parar": "रोकें",
 "Golpes, magia, vozes, trabalho e cerco": "वार, जादू, आवाज़ें, काम और घेराबंदी",
-"Ouça os sons": "ध्वनियाँ सुनें",
 "Golpes": "वार",
 "Tocam no combate, no tempo exato de cada golpe.": "लड़ाई में हर वार के ठीक समय पर बजती हैं।",
 "Espadão": "महातलवार",
@@ -1330,8 +1323,7 @@
 "Fogueira": "अलाव",
 "Salão do castelo": "महल का हॉल",
 "curado": "ठीक हुआ",
-"# sons. No jogo, o mod usa os sons do próprio Minecraft, com o nome em cada botão.": "# ध्वनियाँ। गेम में मॉड Minecraft की अपनी ध्वनियाँ इस्तेमाल करता है, नाम हर बटन पर है।",
-"Aqui no navegador toca uma prévia nossa, parecida.": "यहाँ ब्राउज़र में हमारी बनाई मिलती-जुलती झलक बजती है।",
 "Sons do Minecraft": "Minecraft की ध्वनियाँ",
-"Golpes, magias, vozes, trompas e balista, tocando junto com as animações.": "वार, जादू, आवाज़ें, तुरही और बैलिस्टा, एनिमेशन के साथ बजते हैं।"
+"# momentos com som. O mod usa só os sons que o jogo já tem.": "ध्वनि वाले # पल। मॉड सिर्फ़ वही ध्वनियाँ इस्तेमाल करता है जो गेम में पहले से हैं।",
+"Golpes, magia, vozes, trabalho e cerco, tudo com os sons do próprio jogo.": "वार, जादू, आवाज़ें, काम और घेराबंदी, सब गेम की अपनी ध्वनियों के साथ।"
 }

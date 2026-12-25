@@ -1162,15 +1162,8 @@
 "Entrar no Discord": "Discordに参加",
 "Todos os mods do The Steel Soul": "The Steel Soulの全Mod",
 "Sons": "サウンド",
-"Sons do mod": "MODのサウンド",
-"Com o som ligado, as animações, as telas e a balista também tocam.": "サウンドをオンにすると、アニメーション、画面、バリスタも鳴ります。",
-"Som ligado": "サウンドオン",
-"Ligar o som": "サウンドをオンにする",
-"Volume": "音量",
-"Ouvir o grupo": "グループを再生",
 "Parar": "停止",
 "Golpes, magia, vozes, trabalho e cerco": "打撃、魔法、声、仕事、攻城",
-"Ouça os sons": "サウンドを聴く",
 "Golpes": "打撃",
 "Tocam no combate, no tempo exato de cada golpe.": "戦闘中、攻撃の瞬間に合わせて鳴ります。",
 "Espadão": "大剣",
@@ -1330,8 +1323,7 @@
 "Fogueira": "焚き火",
 "Salão do castelo": "城の広間",
 "curado": "回復",
-"# sons. No jogo, o mod usa os sons do próprio Minecraft, com o nome em cada botão.": "#個の音。ゲーム内ではMinecraft本来の音を使い、名前を各ボタンに表示しています。",
-"Aqui no navegador toca uma prévia nossa, parecida.": "ブラウザでは、似せて自作した試聴音が鳴ります。",
 "Sons do Minecraft": "Minecraftのサウンド",
-"Golpes, magias, vozes, trompas e balista, tocando junto com as animações.": "打撃、魔法、声、角笛、バリスタがアニメーションに合わせて鳴ります。"
+"# momentos com som. O mod usa só os sons que o jogo já tem.": "音が鳴る場面は#個。MODはゲームにすでにある音だけを使います。",
+"Golpes, magia, vozes, trabalho e cerco, tudo com os sons do próprio jogo.": "打撃、魔法、声、仕事、攻城。すべてゲーム本来の音です。"
 }

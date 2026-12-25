@@ -30,4 +30,4 @@ Keep `<script src="https://the-steel-soul.github.io/kit/more.js" defer></script>
 
 ## Sounds
 
-In game, the mod only points to Minecraft's own sounds. The files in `sons/` are previews made from scratch for this site. No Mojang audio is hosted here.
+The mod only uses Minecraft's own sounds. This site lists their names and hosts no audio.

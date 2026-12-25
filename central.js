@@ -49,7 +49,7 @@ function telas() {
 let atual = '';
 const pintar = (a) => { if (a === 'telas') telas(); else if (PAG[a]) $(a).innerHTML = PAG[a](); VISTA.pousar(a); I18N.traduz(a === 'animacoes' ? $('animacoes') : $(a)); };
 function abrir(a, topo = 1) {
-  if (!ABAS.includes(a)) a = 'animacoes'; const mudou = atual !== a; if (mudou && atual === 'sons') SOM.sair(); atual = a;
+  if (!ABAS.includes(a)) a = 'animacoes'; const mudou = atual !== a; atual = a;
   for (const x of ABAS) { $(x).hidden = x !== a; const b = $('ab-' + x); b.setAttribute('aria-selected', x === a); b.tabIndex = x === a ? 0 : -1; }
   const b = $('ab-' + a), n = $('abas'); n.scrollTo({ left: b.offsetLeft - (n.clientWidth - b.offsetWidth) / 2 });
   pintar(a); if (mudou && topo) scrollTo(0, 0);

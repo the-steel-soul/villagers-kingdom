@@ -1162,15 +1162,8 @@
 "Entrar no Discord": "加入 Discord",
 "Todos os mods do The Steel Soul": "The Steel Soul 的全部模组",
 "Sons": "声音",
-"Sons do mod": "模组音效",
-"Com o som ligado, as animações, as telas e a balista também tocam.": "开启声音后，动画、界面和弩炮也会发声。",
-"Som ligado": "声音已开",
-"Ligar o som": "开启声音",
-"Volume": "音量",
-"Ouvir o grupo": "播放整组",
 "Parar": "停止",
 "Golpes, magia, vozes, trabalho e cerco": "打击、魔法、人声、劳作与攻城",
-"Ouça os sons": "试听音效",
 "Golpes": "打击",
 "Tocam no combate, no tempo exato de cada golpe.": "在战斗中随每次攻击准时响起。",
 "Espadão": "巨剑",
@@ -1330,8 +1323,7 @@
 "Fogueira": "篝火",
 "Salão do castelo": "城堡大厅",
 "curado": "治愈",
-"# sons. No jogo, o mod usa os sons do próprio Minecraft, com o nome em cada botão.": "#个声音。游戏中模组使用Minecraft自带的声音，名称见各按钮。",
-"Aqui no navegador toca uma prévia nossa, parecida.": "浏览器中播放的是我们自制的相似试听。",
 "Sons do Minecraft": "Minecraft音效",
-"Golpes, magias, vozes, trompas e balista, tocando junto com as animações.": "打击、法术、人声、号角与弩炮，随动画一同响起。"
+"# momentos com som. O mod usa só os sons que o jogo já tem.": "#个发声时刻。模组只使用游戏自带的声音。",
+"Golpes, magia, vozes, trabalho e cerco, tudo com os sons do próprio jogo.": "打击、魔法、人声、劳作与攻城，全部使用游戏自带的声音。"
 }
