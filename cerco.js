@@ -1,6 +1,6 @@
 // Armas de cerco operadas por villager. T = tempo do ciclo em ticks, tiro sempre no mesmo quadro
 const ARMC = {
-  balista: { n: 'Fixed Ballista', d: 'Fixa. Vai na muralha, na torre de vigia ou no portão.', mun: [['lanca', 'Lança de ferro', 16, 'Atravessa 2 inimigos']], al: [4, 64], rec: 4, gu: 1, vida: 80, comp: 16, giro: 'Volta completa', inc: 'de 25 graus para baixo a 35 para cima', rc: [['madeira', 6, 'troncos'], ['ferro', 4, 'lingotes de ferro'], ['', 3, 'linhas'], ['', 1, 'besta']], s: 'd' },
+  balista: { n: 'Fixed Ballista', d: 'Fixa. Vai na muralha, na torre de vigia ou no portão.', mun: [['lanca', 'Lança de ferro', 16, 'Atravessa 2 inimigos']], al: [4, 64], rec: 4, gu: 1, vida: 80, comp: 8, giro: 'Volta completa', inc: 'de 25 graus para baixo a 35 para cima', rc: [['madeira', 6, 'troncos'], ['ferro', 4, 'lingotes de ferro'], ['', 3, 'linhas'], ['', 1, 'besta']], s: 'd' },
   movel: { n: 'Mobile Ballista', d: 'Sobre rodas. Vai com o exército e para antes de atirar.', mun: [['lanca', 'Lança de ferro', 14, 'Atravessa 2 inimigos']], al: [4, 48], rec: 5, gu: 1, vida: 60, comp: 8, giro: '60 graus para cada lado', inc: 'de 10 graus para baixo a 25 para cima', rc: [['madeira', 8, 'troncos'], ['ferro', 6, 'lingotes de ferro'], ['', 3, 'linhas'], ['', 1, 'besta']], s: 'd' }
 };
 const CICLO = 110, TIRO = 58;

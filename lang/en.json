@@ -1325,5 +1325,18 @@
 "curado": "healed",
 "Sons do Minecraft": "Minecraft sounds",
 "# momentos com som. O mod usa só os sons que o jogo já tem.": "# moments with sound. The mod only uses sounds the game already has.",
-"Golpes, magia, vozes, trabalho e cerco, tudo com os sons do próprio jogo.": "Strikes, magic, voices, work and siege, all with the game's own sounds."
+"Golpes, magia, vozes, trabalho e cerco, tudo com os sons do próprio jogo.": "Strikes, magic, voices, work and siege, all with the game's own sounds.",
+"Maça": "Mace",
+"Machado e maça": "Axe and mace",
+"Machado ou maça. Elite usa dois machados": "Axe or mace. Elite uses two axes",
+"Bárbaro de machado ou maça": "Barbarian with axe or mace",
+"A maça tem golpes próprios": "The mace has its own moves",
+"Segurar com a maça": "Block with the mace",
+"# lingote e # gravetos fazem #": "# ingot and # sticks make #",
+"É a lança do próprio Minecraft. A que cai no chão ou na parede pode ser recolhida.": "It is Minecraft's own spear. Any that hit the ground or a wall can be picked up.",
+"Arma do jogo em cada versão": "Game weapons by version",
+"#.# em diante": "#.# and later",
+"Balista atira lança de ferro. Lanceiro usa a mesma lança. Bárbaro usa machado ou maça.": "The ballista fires iron spears. The Spearman uses the same spear. The Barbarian uses an axe or mace.",
+"Balista atira # flechas por tiro. Lanceiro usa tridente, que já vem no contrato. Bárbaro usa machado ou maça.": "The ballista fires # arrows per shot. The Spearman uses a trident, included in the contract. The Barbarian uses an axe or mace.",
+"Balista atira # flechas por tiro. Lanceiro usa tridente, que já vem no contrato. Bárbaro usa só machado.": "The ballista fires # arrows per shot. The Spearman uses a trident, included in the contract. The Barbarian uses only an axe."
 }

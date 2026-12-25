@@ -1325,5 +1325,18 @@
 "curado": "回復",
 "Sons do Minecraft": "Minecraftのサウンド",
 "# momentos com som. O mod usa só os sons que o jogo já tem.": "音が鳴る場面は#個。MODはゲームにすでにある音だけを使います。",
-"Golpes, magia, vozes, trabalho e cerco, tudo com os sons do próprio jogo.": "打撃、魔法、声、仕事、攻城。すべてゲーム本来の音です。"
+"Golpes, magia, vozes, trabalho e cerco, tudo com os sons do próprio jogo.": "打撃、魔法、声、仕事、攻城。すべてゲーム本来の音です。",
+"Maça": "メイス",
+"Machado e maça": "斧とメイス",
+"Machado ou maça. Elite usa dois machados": "斧かメイス。エリートは二丁斧",
+"Bárbaro de machado ou maça": "斧かメイスのバーバリアン",
+"A maça tem golpes próprios": "メイスには専用の技がある",
+"Segurar com a maça": "メイスで受ける",
+"# lingote e # gravetos fazem #": "インゴット#と棒#で#本",
+"É a lança do próprio Minecraft. A que cai no chão ou na parede pode ser recolhida.": "Minecraft本来の槍です。地面や壁に当たった槍は回収できます。",
+"Arma do jogo em cada versão": "バージョンごとの武器",
+"#.# em diante": "#.#以降",
+"Balista atira lança de ferro. Lanceiro usa a mesma lança. Bárbaro usa machado ou maça.": "バリスタは鉄の槍を撃つ。槍兵も同じ槍を使う。バーバリアンは斧かメイス。",
+"Balista atira # flechas por tiro. Lanceiro usa tridente, que já vem no contrato. Bárbaro usa machado ou maça.": "バリスタは一射ごとに矢を#本撃つ。槍兵は契約に含まれるトライデントを使う。バーバリアンは斧かメイス。",
+"Balista atira # flechas por tiro. Lanceiro usa tridente, que já vem no contrato. Bárbaro usa só machado.": "バリスタは一射ごとに矢を#本撃つ。槍兵は契約に含まれるトライデントを使う。バーバリアンは斧のみ。"
 }

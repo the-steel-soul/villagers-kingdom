@@ -38,7 +38,7 @@ const ELENCO = [
     mi('espadachim', 1, { cab: 'gorroV', r: 'montante' }),
     mi('espadachim', 2, { cab: 'elmoR', r: 'montante', bracoA: 1, cicatriz: 1 }),
     mi('espadachim', 3, { cab: 'elmoR', r: 'montante', bracoA: 1, cos: 'capaB' })] },
-  { id: 'barbaro', n: 'Bárbaro', g: 's', k: 'duas', alt: [{ n: 'Machado' }, { n: 'Clava', k: 'clava', r: 'maca', l: 0 }], d: 'Avança e bate pesado', v: [
+  { id: 'barbaro', n: 'Bárbaro', g: 's', k: 'duas', alt: [{ n: 'Machado' }, { n: 'Maça', k: 'clava', r: 'maca', l: 0 }], d: 'Avança e bate pesado', v: [
     mi('barbaro', 1, { r: 'machadao', barba: '#6b3a1e', bol: 1 }),
     mi('barbaro', 2, { cab: 'elmoV', r: 'machadao', barba: '#6b3a1e', manto: 1, bol: 1 }),
     mi('barbaro', 3, { cab: 'elmoV', k: 'dupla', r: 'machado', l: 'machado', barba: '#6b3a1e', manto: 1, bol: 1 })] },
@@ -96,7 +96,7 @@ const ELENCO = [
     mc('espadachim', 1, { tas: 1, r: 'montante' }),
     mc('espadachim', 2, { tas: 1, r: 'montante', cos: 'capaT' }),
     mc('espadachim', 3, { tas: 1, r: 'montante', cos: 'capaT' })] },
-  { id: 'bruto', n: 'Bruto mercenário', g: 'm', k: 'duas', alt: [{ n: 'Machado' }, { n: 'Clava', k: 'clava', r: 'maca', l: 0 }], d: 'Peito aberto, bate pesado', v: [
+  { id: 'bruto', n: 'Bruto mercenário', g: 'm', k: 'duas', alt: [{ n: 'Machado' }, { n: 'Maça', k: 'clava', r: 'maca', l: 0 }], d: 'Peito aberto, bate pesado', v: [
     mc('bruto', 1, { cab: 'faixaM', r: 'machadao' }),
     mc('bruto', 2, { cab: 'faixaM', r: 'machadao' }),
     mc('bruto', 3, { k: 'dupla', r: 'machado', l: 'machado', sp: 1 })] },
