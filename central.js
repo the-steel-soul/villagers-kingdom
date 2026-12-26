@@ -1,5 +1,5 @@
 {
-const $ = (i) => document.getElementById(i), ABAS = ['inicio', 'animacoes', 'telas', 'sons', 'vila', 'regras', 'receitas', 'exercito', 'precos', 'rankings', 'invasoes', 'territorio', 'cerco', 'estruturas', 'reino', 'tudo'], feito = {};
+const $ = (i) => document.getElementById(i), ABAS = ['inicio', 'animacoes', 'telas', 'sons', 'vila', 'regras', 'bancadas', 'receitas', 'exercito', 'precos', 'rankings', 'invasoes', 'territorio', 'cerco', 'estruturas', 'reino', 'tudo'], feito = {};
 const V = { tnv: 0, enc: 'paladino', earm: '', atr: 0, tp: 'Todos', ts: 'Todas', cal: { farmer: 1, courier: 1, s0: 4 } };
 const ROM = ['Recruta', 'Veterano', 'Elite'];
 const quadro = (t, c, s = '') => `<section class="pn"><h2>${t}${s ? tag(s) : ''}</h2>${c}</section>`;
@@ -39,6 +39,7 @@ const PAG = {
     + `<div class="par">${quadro('Com os outros Steel Soul', `<ul class="lis">${INTEG.map(([a, b]) => `<li><b>${a}</b><span>${b}</span></li>`).join('')}</ul><p class="nota">Sozinho já funciona. Os outros só somam.</p>`, 'd')}${quadro('Versões', `<ul class="lis">${VERS.map(([a, b]) => `<li><b>${a}</b><span>${b}</span></li>`).join('')}</ul>`, 'd')}</div>`
     ,
   sons: () => sonsHTML(),
+  bancadas: () => bancadasHTML(),
   receitas: () => receitasHTML(),
   regras: () => regrasHTML(),
   tudo: () => { const F = TUDO.filter((x) => (V.tp === 'Todos' || x[0] === V.tp) && (V.ts === 'Todas' || SIT[x[3]] === V.ts)), q = (s) => TUDO.filter((x) => x[3] === s).length;
@@ -49,7 +50,7 @@ function telas() {
   $('tela').innerHTML = `<div class="pn jogo">${TELAS[ST.tela][1]()}</div><p class="ex">Tela de exemplo: nomes e quantidades são ilustrativos.</p>`;
 }
 let atual = '';
-const pintar = (a) => { if (a === 'telas') telas(); else if (PAG[a]) $(a).innerHTML = PAG[a](); VISTA.pousar(a); I18N.traduz(a === 'animacoes' ? $('animacoes') : $(a)); };
+const pintar = (a) => { if (a === 'telas') telas(); else if (PAG[a]) $(a).innerHTML = PAG[a](); if (a === 'bancadas') pousarBanc(); VISTA.pousar(a); I18N.traduz(a === 'animacoes' ? $('animacoes') : $(a)); };
 function abrir(a, topo = 1) {
   if (!ABAS.includes(a)) a = 'animacoes'; const mudou = atual !== a; atual = a;
   for (const x of ABAS) { $(x).hidden = x !== a; const b = $('ab-' + x); b.setAttribute('aria-selected', x === a); b.tabIndex = x === a ? 0 : -1; }
