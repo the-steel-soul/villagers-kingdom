@@ -1436,11 +1436,11 @@
 "Fio de linha": "Hilo",
 "Recuperado": "Recuperado",
 "Bancadas": "Estaciones",
-"Composteira de um lado, balcão de sementes do outro.": "Compostador a un lado, mostrador de semillas al otro.",
-"Fornalha embaixo, carne pendurada na fumaça em cima.": "Horno abajo, carne colgada en el humo arriba.",
-"Barril aberto, com peixe, rede, corda e vara.": "Barril abierto, con pescado, red, cuerda y caña.",
-"Bancada de ferro, caixa de minério e lampião aceso.": "Banco de hierro, caja de mineral y farol encendido.",
-"Cepo com machado e mesa com serra que gira.": "Tocón con hacha y mesa con sierra giratoria.",
+"Canteiro de pedra e barraca de feira com telhado de palha.": "Jardinera de piedra y puesto de feria con techo de paja.",
+"Forno de pedra em arco e defumador de enxaimel com telhado.": "Horno de piedra en arco y ahumadero de entramado con tejado.",
+"Barril com aros de ferro, arpão, rede e lampião no poste.": "Barril con aros de hierro, arpón, red y farol en el poste.",
+"Forja de pedra com fole, bigorna no cepo e caixa de minério.": "Forja de piedra con fuelle, yunque sobre tocón y caja de mineral.",
+"Cepo com machado duplo e cavalete com serra de arco.": "Tocón con hacha doble y caballete con sierra de arco.",
 "Blocos: # de largura, # de altura. Arraste para girar.": "Bloques: # de ancho, # de alto. Arrastra para girar.",
 "Metal por nível": "Metal por nivel",
 "Cobre": "Cobre",
@@ -1457,5 +1457,6 @@
 "Bancadas de contrato": "Estaciones de contrato",
 "# bancadas em #D, cada uma com a sua tela": "# estaciones en #D, cada una con su pantalla",
 "Ver Bancadas de contrato": "Ver Estaciones de contrato",
-"Animar": "Animar"
+"Animar": "Animar",
+"Inventário": "Inventario"
 }

@@ -1436,11 +1436,11 @@
 "Fio de linha": "धागा",
 "Recuperado": "स्वस्थ",
 "Bancadas": "कार्य-मेज़ें",
-"Composteira de um lado, balcão de sementes do outro.": "एक ओर कम्पोस्टर, दूसरी ओर बीजों का काउंटर।",
-"Fornalha embaixo, carne pendurada na fumaça em cima.": "नीचे भट्टी, ऊपर धुएँ में लटका मांस।",
-"Barril aberto, com peixe, rede, corda e vara.": "खुला बैरल, मछली, जाल, रस्सी और छड़ी के साथ।",
-"Bancada de ferro, caixa de minério e lampião aceso.": "लोहे की मेज़, अयस्क की पेटी और जलती लालटेन।",
-"Cepo com machado e mesa com serra que gira.": "कुल्हाड़ी वाला ठूँठ और घूमती आरी वाली मेज़।",
+"Canteiro de pedra e barraca de feira com telhado de palha.": "पत्थर की क्यारी और फूस की छत वाली बाज़ार की दुकान।",
+"Forno de pedra em arco e defumador de enxaimel com telhado.": "मेहराबदार पत्थर की भट्टी और छत वाला लकड़ी के ढाँचे का धूम्रघर।",
+"Barril com aros de ferro, arpão, rede e lampião no poste.": "लोहे के छल्लों वाला बैरल, भाला, जाल और खंभे पर लालटेन।",
+"Forja de pedra com fole, bigorna no cepo e caixa de minério.": "धौंकनी वाली पत्थर की भट्टी, ठूँठ पर निहाई और अयस्क की पेटी।",
+"Cepo com machado duplo e cavalete com serra de arco.": "दोधारी कुल्हाड़ी वाला ठूँठ और कमान-आरी वाला अड्डा।",
 "Blocos: # de largura, # de altura. Arraste para girar.": "ब्लॉक: चौड़ाई #, ऊँचाई #। घुमाने के लिए खींचें।",
 "Metal por nível": "स्तर के अनुसार धातु",
 "Cobre": "ताँबा",
@@ -1457,5 +1457,6 @@
 "Bancadas de contrato": "अनुबंध की मेज़ें",
 "# bancadas em #D, cada uma com a sua tela": "# मेज़ें #D में, हर एक की अपनी स्क्रीन",
 "Ver Bancadas de contrato": "अनुबंध की मेज़ें देखें",
-"Animar": "चलाएँ"
+"Animar": "चलाएँ",
+"Inventário": "इन्वेंटरी"
 }

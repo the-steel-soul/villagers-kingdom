@@ -1436,11 +1436,11 @@
 "Fio de linha": "Ficelle",
 "Recuperado": "Rétabli",
 "Bancadas": "Établis",
-"Composteira de um lado, balcão de sementes do outro.": "Composteur d'un côté, comptoir à graines de l'autre.",
-"Fornalha embaixo, carne pendurada na fumaça em cima.": "Foyer en bas, viande suspendue dans la fumée en haut.",
-"Barril aberto, com peixe, rede, corda e vara.": "Tonneau ouvert, avec poisson, filet, corde et canne.",
-"Bancada de ferro, caixa de minério e lampião aceso.": "Établi de fer, caisse de minerai et lanterne allumée.",
-"Cepo com machado e mesa com serra que gira.": "Billot avec hache et table à scie tournante.",
+"Canteiro de pedra e barraca de feira com telhado de palha.": "Jardinière de pierre et étal de marché au toit de chaume.",
+"Forno de pedra em arco e defumador de enxaimel com telhado.": "Four de pierre voûté et fumoir à colombages avec toit.",
+"Barril com aros de ferro, arpão, rede e lampião no poste.": "Tonneau cerclé de fer, harpon, filet et lanterne sur poteau.",
+"Forja de pedra com fole, bigorna no cepo e caixa de minério.": "Forge de pierre avec soufflet, enclume sur billot et caisse de minerai.",
+"Cepo com machado duplo e cavalete com serra de arco.": "Billot avec hache double et chevalet avec scie à cadre.",
 "Blocos: # de largura, # de altura. Arraste para girar.": "Blocs : # de large, # de haut. Faites glisser pour tourner.",
 "Metal por nível": "Métal selon le niveau",
 "Cobre": "Cuivre",
@@ -1457,5 +1457,6 @@
 "Bancadas de contrato": "Postes de contrat",
 "# bancadas em #D, cada uma com a sua tela": "# postes en #D, chacun avec son écran",
 "Ver Bancadas de contrato": "Voir les postes de contrat",
-"Animar": "Animer"
+"Animar": "Animer",
+"Inventário": "Inventaire"
 }

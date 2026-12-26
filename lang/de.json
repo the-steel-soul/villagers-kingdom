@@ -1436,11 +1436,11 @@
 "Fio de linha": "Faden",
 "Recuperado": "Genesen",
 "Bancadas": "Werkbänke",
-"Composteira de um lado, balcão de sementes do outro.": "Komposter auf der einen, Saatguttheke auf der anderen Seite.",
-"Fornalha embaixo, carne pendurada na fumaça em cima.": "Unten der Ofen, oben hängt Fleisch im Rauch.",
-"Barril aberto, com peixe, rede, corda e vara.": "Offenes Fass mit Fisch, Netz, Seil und Angel.",
-"Bancada de ferro, caixa de minério e lampião aceso.": "Eisenbank, Erzkiste und brennende Laterne.",
-"Cepo com machado e mesa com serra que gira.": "Hackklotz mit Axt und Tisch mit drehender Säge.",
+"Canteiro de pedra e barraca de feira com telhado de palha.": "Steinbeet und Marktstand mit Strohdach.",
+"Forno de pedra em arco e defumador de enxaimel com telhado.": "Steinofen mit Bogen und Fachwerk-Räucherkammer mit Dach.",
+"Barril com aros de ferro, arpão, rede e lampião no poste.": "Fass mit Eisenreifen, Harpune, Netz und Laterne am Pfosten.",
+"Forja de pedra com fole, bigorna no cepo e caixa de minério.": "Steinschmiede mit Blasebalg, Amboss auf Klotz und Erzkiste.",
+"Cepo com machado duplo e cavalete com serra de arco.": "Hackklotz mit Doppelaxt und Sägebock mit Bügelsäge.",
 "Blocos: # de largura, # de altura. Arraste para girar.": "Blöcke: # breit, # hoch. Zum Drehen ziehen.",
 "Metal por nível": "Metall je Stufe",
 "Cobre": "Kupfer",
@@ -1457,5 +1457,6 @@
 "Bancadas de contrato": "Vertragsstationen",
 "# bancadas em #D, cada uma com a sua tela": "# Stationen in #D, jede mit eigenem Fenster",
 "Ver Bancadas de contrato": "Vertragsstationen ansehen",
-"Animar": "Animieren"
+"Animar": "Animieren",
+"Inventário": "Inventar"
 }

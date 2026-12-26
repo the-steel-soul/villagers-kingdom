@@ -1436,11 +1436,11 @@
 "Fio de linha": "线",
 "Recuperado": "康复",
 "Bancadas": "工作站",
-"Composteira de um lado, balcão de sementes do outro.": "一侧是堆肥桶，另一侧是种子柜台。",
-"Fornalha embaixo, carne pendurada na fumaça em cima.": "下层是炉膛，上层挂着熏肉。",
-"Barril aberto, com peixe, rede, corda e vara.": "敞口木桶，配有鱼、渔网、绳索和钓竿。",
-"Bancada de ferro, caixa de minério e lampião aceso.": "铁制工作台、矿石箱和点亮的灯笼。",
-"Cepo com machado e mesa com serra que gira.": "插着斧头的木墩和带旋转锯片的桌子。",
+"Canteiro de pedra e barraca de feira com telhado de palha.": "石砌种植槽和茅草顶集市摊位。",
+"Forno de pedra em arco e defumador de enxaimel com telhado.": "石拱炉灶，上方是带屋顶的木骨架熏房。",
+"Barril com aros de ferro, arpão, rede e lampião no poste.": "铁箍木桶，配有鱼叉、渔网和灯柱。",
+"Forja de pedra com fole, bigorna no cepo e caixa de minério.": "带风箱的石砌锻炉、木墩铁砧和矿石箱。",
+"Cepo com machado duplo e cavalete com serra de arco.": "插着双刃斧的木墩和带弓锯的锯木架。",
 "Blocos: # de largura, # de altura. Arraste para girar.": "方块：宽 #，高 #。拖动旋转。",
 "Metal por nível": "各等级的金属",
 "Cobre": "铜",
@@ -1457,5 +1457,6 @@
 "Bancadas de contrato": "契约工作站",
 "# bancadas em #D, cada uma com a sua tela": "# 个 #D 工作站，各有专属界面",
 "Ver Bancadas de contrato": "查看契约工作站",
-"Animar": "播放"
+"Animar": "播放",
+"Inventário": "物品栏"
 }

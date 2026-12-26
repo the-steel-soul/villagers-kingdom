@@ -1436,11 +1436,11 @@
 "Fio de linha": "糸",
 "Recuperado": "回復",
 "Bancadas": "作業台",
-"Composteira de um lado, balcão de sementes do outro.": "片側はコンポスター、もう片側は種の台。",
-"Fornalha embaixo, carne pendurada na fumaça em cima.": "下はかまど、上は煙の中に吊るした肉。",
-"Barril aberto, com peixe, rede, corda e vara.": "魚、網、ロープ、釣竿のある開いた樽。",
-"Bancada de ferro, caixa de minério e lampião aceso.": "鉄の作業台、鉱石の箱、灯るランタン。",
-"Cepo com machado e mesa com serra que gira.": "斧の刺さった切り株と、回るのこぎりの台。",
+"Canteiro de pedra e barraca de feira com telhado de palha.": "石の花壇と、わらぶき屋根の市場の屋台。",
+"Forno de pedra em arco e defumador de enxaimel com telhado.": "アーチ型の石かまどと、屋根付きの木骨造りの燻製小屋。",
+"Barril com aros de ferro, arpão, rede e lampião no poste.": "鉄のたがの樽、銛、網、柱のランタン。",
+"Forja de pedra com fole, bigorna no cepo e caixa de minério.": "ふいご付きの石の炉、切り株の金床、鉱石の箱。",
+"Cepo com machado duplo e cavalete com serra de arco.": "両刃斧の切り株と、弓のこの木挽き台。",
 "Blocos: # de largura, # de altura. Arraste para girar.": "ブロック：幅#、高さ#。ドラッグで回転。",
 "Metal por nível": "レベルごとの金属",
 "Cobre": "銅",
@@ -1457,5 +1457,6 @@
 "Bancadas de contrato": "契約の作業台",
 "# bancadas em #D, cada uma com a sua tela": "#種の#D作業台、それぞれ専用画面つき",
 "Ver Bancadas de contrato": "契約の作業台を見る",
-"Animar": "再生"
+"Animar": "再生",
+"Inventário": "インベントリ"
 }

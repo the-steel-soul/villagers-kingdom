@@ -1436,11 +1436,11 @@
 "Fio de linha": "String",
 "Recuperado": "Recovered",
 "Bancadas": "Stations",
-"Composteira de um lado, balcão de sementes do outro.": "Composter on one side, seed counter on the other.",
-"Fornalha embaixo, carne pendurada na fumaça em cima.": "Firebox below, meat hanging in the smoke above.",
-"Barril aberto, com peixe, rede, corda e vara.": "Open barrel with fish, net, rope and rod.",
-"Bancada de ferro, caixa de minério e lampião aceso.": "Iron bench, ore crate and a lit lantern.",
-"Cepo com machado e mesa com serra que gira.": "Chopping block with an axe and a table with a spinning saw.",
+"Canteiro de pedra e barraca de feira com telhado de palha.": "Stone planter and a market stall with a thatched roof.",
+"Forno de pedra em arco e defumador de enxaimel com telhado.": "Arched stone oven and a half-timbered smokehouse with a roof.",
+"Barril com aros de ferro, arpão, rede e lampião no poste.": "Iron-hooped barrel with harpoon, net and a lantern on a post.",
+"Forja de pedra com fole, bigorna no cepo e caixa de minério.": "Stone forge with bellows, anvil on a stump and an ore crate.",
+"Cepo com machado duplo e cavalete com serra de arco.": "Chopping block with a double axe and a sawhorse with a bow saw.",
 "Blocos: # de largura, # de altura. Arraste para girar.": "Blocks: # wide, # tall. Drag to rotate.",
 "Metal por nível": "Metal by level",
 "Cobre": "Copper",
@@ -1457,5 +1457,6 @@
 "Bancadas de contrato": "Contract stations",
 "# bancadas em #D, cada uma com a sua tela": "# stations in #D, each with its own screen",
 "Ver Bancadas de contrato": "See Contract stations",
-"Animar": "Animate"
+"Animar": "Animate",
+"Inventário": "Inventory"
 }
