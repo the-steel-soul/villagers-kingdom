@@ -50,7 +50,7 @@ function telas() {
   $('tela').innerHTML = `<div class="pn jogo">${TELAS[ST.tela][1]()}</div><p class="ex">Tela de exemplo: nomes e quantidades são ilustrativos.</p>`;
 }
 let atual = '';
-const pintar = (a) => { if (a === 'telas') telas(); else if (PAG[a]) $(a).innerHTML = PAG[a](); if (a === 'bancadas') pousarBanc(); VISTA.pousar(a); I18N.traduz(a === 'animacoes' ? $('animacoes') : $(a)); };
+const pintar = (a) => { if (a === 'telas') telas(); else if (PAG[a]) $(a).innerHTML = PAG[a](); if (a === 'bancadas') pousarBanc(); VISTA.pousar(a); pintarInv(); I18N.traduz(a === 'animacoes' ? $('animacoes') : $(a)); };
 function abrir(a, topo = 1) {
   if (!ABAS.includes(a)) a = 'animacoes'; const mudou = atual !== a; atual = a;
   for (const x of ABAS) { $(x).hidden = x !== a; const b = $('ab-' + x); b.setAttribute('aria-selected', x === a); b.tabIndex = x === a ? 0 : -1; }
