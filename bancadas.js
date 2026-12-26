@@ -1,11 +1,11 @@
 // Bancadas de contrato: bloco 3D com 16 pixels por bloco e a tela de cada uma, pintada pixel a pixel
 const METB = [['Cobre', '#c0714f'], ['Ferro', '#b3b5ba'], ['Ouro', '#f0c040'], ['Diamante', '#56d6c9'], ['Netherite', '#5a5358']];
 const BANC = {
-  farmer: { n: 'Contract Composter', t: 'Farmer', nome: 'Rosa', w: 2, h: 1, d: 'Composteira com trigo e bancada com feno e foice.', tela: 'fazenda', usa: [['enxada', 'Enxada de ferro'], ['pao', 'Pão'], ['semente', 'Sementes']], sai: [['trigo', 'Trigo', 48], ['cenoura', 'Cenoura', 23], ['beterraba', 'Beterraba', 17], ['pao', 'Pão', 12], ['feno', 'Fardo de feno', 3], ['farinha', 'Farinha de osso', 9]] },
-  rancher: { n: 'Contract Smoker', t: 'Rancher', nome: 'Nilo', w: 1, h: 2, d: 'Defumador aceso, com carne pendurada em cima.', tela: 'rancho', usa: [['espada', 'Espada de ferro'], ['pao', 'Pão'], ['carvao', 'Carvão']], sai: [['carne', 'Carne', 34], ['couro', 'Couro', 12], ['la', 'Lã', 16], ['pena', 'Pena', 21], ['ovo', 'Ovo', 14], null] },
-  fisherman: { n: 'Contract Barrel', t: 'Fisherman', nome: 'Jonas', w: 1, h: 1, d: 'Barril de água com peixe, corda e vara.', tela: 'pesca', usa: [['vara', 'Vara de pesca'], ['pao', 'Pão'], ['carvao', 'Carvão']], sai: [['peixe', 'Peixe', 41], ['amuleto', 'Tesouro', 1], ['arco', 'Arco', 1], null, null, null] },
-  miner: { n: 'Miner Smithing Table', t: 'Miner', nome: 'Caio', w: 2, h: 1, d: 'Forja acesa e mesa de ferraria com picareta.', tela: 'mina', usa: [['picareta', 'Picareta de ferro'], ['pao', 'Pão'], ['tocha', 'Tocha']], sai: [['carvao', 'Carvão', 57], ['ferro', 'Barra de ferro', 22], ['ouro', 'Barra de ouro', 6], ['esmeralda', 'Esmeralda', 2], ['diamante', 'Diamante', 1], null] },
-  lumberjack: { n: 'Lumberjack Smithing Table', t: 'Lumberjack', nome: 'Davi', w: 3, h: 1, d: 'Cepo com machado e tora no cavalete, com serra.', tela: 'bosque', usa: [['machado', 'Machado de ferro'], ['pao', 'Pão'], ['muda', 'Muda']], sai: [['madeira', 'Tronco', 64], ['muda', 'Muda', 18], ['maca', 'Maçã', 5], null, null, null] }
+  farmer: { n: 'Contract Composter', t: 'Farmer', nome: 'Rosa', w: 2, h: 1, d: 'A composteira do jogo, com um balcão da mesma madeira ao lado.', tela: 'fazenda', usa: [['enxada', 'Enxada de ferro'], ['pao', 'Pão'], ['semente', 'Sementes']], sai: [['trigo', 'Trigo', 48], ['cenoura', 'Cenoura', 23], ['beterraba', 'Beterraba', 17], ['pao', 'Pão', 12], ['feno', 'Fardo de feno', 3], ['farinha', 'Farinha de osso', 9]] },
+  rancher: { n: 'Contract Smoker', t: 'Rancher', nome: 'Nilo', w: 1, h: 2, d: 'O defumador do jogo, com uma câmara para pendurar carne em cima.', tela: 'rancho', usa: [['espada', 'Espada de ferro'], ['pao', 'Pão'], ['carvao', 'Carvão']], sai: [['carne', 'Carne', 34], ['couro', 'Couro', 12], ['la', 'Lã', 16], ['pena', 'Pena', 21], ['ovo', 'Ovo', 14], null] },
+  fisherman: { n: 'Contract Barrel', t: 'Fisherman', nome: 'Jonas', w: 1, h: 1, d: 'O barril do jogo aberto, com água, peixe e vara.', tela: 'pesca', usa: [['vara', 'Vara de pesca'], ['pao', 'Pão'], ['carvao', 'Carvão']], sai: [['peixe', 'Peixe', 41], ['amuleto', 'Tesouro', 1], ['arco', 'Arco', 1], null, null, null] },
+  miner: { n: 'Miner Smithing Table', t: 'Miner', nome: 'Caio', w: 2, h: 1, d: 'A mesa de ferraria do jogo, com uma forja acesa ao lado.', tela: 'mina', usa: [['picareta', 'Picareta de ferro'], ['pao', 'Pão'], ['tocha', 'Tocha']], sai: [['carvao', 'Carvão', 57], ['ferro', 'Barra de ferro', 22], ['ouro', 'Barra de ouro', 6], ['esmeralda', 'Esmeralda', 2], ['diamante', 'Diamante', 1], null] },
+  lumberjack: { n: 'Lumberjack Smithing Table', t: 'Lumberjack', nome: 'Davi', w: 3, h: 1, d: 'A mesa de ferraria do jogo, com um cavalete de serrar tora.', tela: 'bosque', usa: [['machado', 'Machado de ferro'], ['pao', 'Pão'], ['muda', 'Muda']], sai: [['madeira', 'Tronco', 64], ['muda', 'Muda', 18], ['maca', 'Maçã', 5], null, null, null] }
 };
 {
 const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -56,47 +56,62 @@ const placa = (g, x, y, z, k, c, m) => { g.add(bx(x - .5, y, z, x + .5, y + 1, z
 const chapinha = (k, c, m, x, y, z) => { const b = at(brasao(k, c, m), x, y, z); b.scale.z = .5; return b; };
 // ferramenta deitada no tampo
 const deita = (o, x, y, z) => { const p = grp(o); o.rotation.x = -Math.PI / 2; p.position.set(x, y, z); p.rotation.y = .5; return p; };
+// ---- bloco comum do jogo: é dele que cada bancada nasce
+const RP = '#8c5c31', ES = '#7a5a35', FR = '#6a4436', TP = '#45464f';
+const ripa = mk('ripae', (x, y, w, h, n) => !lado(n) ? S(RP, (x + y) % 5 === 0 ? .88 : 1) : x % 4 === 3 ? S(RP, .44) : S(RP, y === 0 ? 1.2 : y > h - 3 ? .77 : R1(x >> 2, y >> 2, 3) < .35 ? .77 : R1(x, y >> 1, 5) < .2 ? .88 : 1));
+const terra = mk('adubo', (x, y) => { const r = R1(x, y, 6); return S(r < .12 ? '#7dbb4a' : '#4d3720', r > .8 ? 1.1 : r < .4 ? .77 : 1); });
+const PEF = (x, y) => S('#8b8a88', y % 5 === 4 || (x + (y / 5 | 0) * 4) % 8 === 7 ? .66 : R1(x, y, 2) < .2 ? .88 : 1), TOR = (x, y) => S('#5b452a', [.66, 1, .88, 1.1, .77][R1(x, (y + x * 3) >> 2, 4) * 5 | 0]);
+const defum = mk('defum', (x, y, w, h, n) => { const q = x < 3 || x > w - 4; if (n === 'top') return x < 2 || y < 2 || x > 13 || y > 13 ? TOR(y, x) : x > 4 && x < 11 && y > 4 && y < 11 ? S('#3b3937', (x + y) % 3 ? 1 : 1.2) : PEF(x, y); if (n === 'bottom') return PEF(x, y); if (q) return TOR(x, y); if (n === 'front' && y > 5 && y < 14) return y === 6 || y === 13 || x === 3 || x === 12 ? S('#4b4947', 1) : y > 10 ? hx(['#ff9a2e', '#ffd05a', '#e8651f'][R1(x, y, 4) * 3 | 0]) : hx('#17100e'); return y < 1 || y > 14 ? TOR(y, x) : PEF(x, y); });
+const aduela = (ab) => mk('barr' + ab, (x, y, w, h, n) => { if (!lado(n)) { const d = Math.max(Math.abs(x - 7.5), Math.abs(y - 7.5)); return d > 6.6 ? S(ES, .66) : d < 2.6 ? hx('#2c1e0f') : y % 4 === 3 ? S(ES, .66) : S(ES, R1(x >> 2, y, 3) < .3 ? .88 : 1); } if (y === 2 || y === 3 || y === 12 || y === 13) return S('#9a7a4d', y % 10 === 2 ? 1.1 : .77); return x % 4 === 3 ? S(ES, .55) : S(ES, R1(x >> 2, y >> 1, 3) < .3 ? .77 : R1(x, y, 5) < .2 ? .88 : 1); });
+const tampo = mk('tampf', (x, y, w, h, n) => n === 'top' ? S(TP, x < 1 || y < 1 ? 1.2 : x > w - 2 || y > h - 2 ? .66 : x === 2 || x === w - 3 || y === 2 || y === h - 3 ? .77 : R1(x, y, 3) < .2 ? .88 : 1) : S(TP, y === 0 ? 1.2 : y === h - 1 ? .66 : 1));
+const madf = mk('madf', (x, y, w, h, n) => S(FR, y % 4 === 3 ? .55 : x === 0 || x === w - 1 ? .66 : R1(x >> 2, y >> 2, 3) < .35 ? .77 : R1(x >> 1, y, 4) < .2 ? .88 : 1)), FER2 = ['.gGGg...G..G', '.gGGg...h..h', '..nn.....hh.', '..nn.....hh.', '..nn....h..h', '..nn....h..h'];
+const madft = mk('madft', (x, y, w, h, n) => { const c = n === 'front' && FER2[y - 3]?.[x - 2]; return c && K[c] ? hx(K[c]) : madf(x, y, w, h, n); });
+const mesaF = () => [bx(0, 0, 0, 16, 12, 16, madft), bx(0, 12, 0, 16, 16, 16, tampo)];
+const BASE = {
+  farmer: () => grp(bx(0, 0, 0, 16, 2, 16, ripa), bx(0, 2, 0, 2, 16, 16, ripa), bx(14, 2, 0, 16, 16, 16, ripa), bx(2, 2, 0, 14, 16, 2, ripa), bx(2, 2, 14, 14, 16, 16, ripa), bx(2, 2, 2, 14, 12, 14, terra)),
+  rancher: () => grp(bx(0, 0, 0, 16, 16, 16, defum)), fisherman: () => grp(bx(0, 0, 0, 16, 16, 16, aduela(0))), miner: () => grp(...mesaF()), lumberjack: () => grp(...mesaF())
+};
 const MOD = {
   farmer(m) {
-    const MT = M.metal(m), ripa = mk('ripav', (x, y, w, h, n) => !lado(n) ? S(AB, .88) : x % 4 === 3 ? S(AB, .55) : S(AB, y < 2 || y > h - 3 ? 1.1 : R1(x >> 2, y >> 2, 3) < .35 ? .77 : R1(x, y >> 1, 5) < .2 ? .88 : 1)), terra = mk('adubo', (x, y) => { const r = R1(x, y, 6); return S(r < .12 ? '#7dbb4a' : '#4d3720', r > .8 ? 1.1 : r < .4 ? .77 : 1); });
-    const g = grp(bx(0, 0, 0, 16, 2, 16, M.tab(EB)), bx(0, 2, 0, 2, 16, 16, ripa), bx(14, 2, 0, 16, 16, 16, ripa), bx(2, 2, 0, 14, 16, 2, ripa), bx(2, 2, 14, 14, 16, 16, ripa), bx(2, 2, 2, 14, 13, 14, terra), bx(-.2, 6, -.2, 16.2, 8, 16.2, MT), planta(TRIGO3, 5.4, 13, 8), planta(TRIGO3, 10.6, 13, 8));
-    g.add(bx(16, 0, 0, 32, 2, 16, M.pedra(PE)), bx(16.5, 2, .5, 31.5, 13, 15.5, M.tab(TE)), bx(16, 2, 13.5, 18, 13, 16, M.viga(EB)), bx(30, 2, 13.5, 32, 13, 16, M.viga(EB)), bx(16, 2, 0, 18, 13, 2.5, M.viga(EB)), bx(30, 2, 0, 32, 13, 2.5, M.viga(EB)), bx(16, 13, 0, 32, 16, 16, M.tab(AB)), chapinha('trigo', '#3f6b33', m, 24, 7.4, 15.8));
+    const MT = M.metal(m), g = BASE.farmer(); g.add(bx(16, 0, 0, 32, 14, 16, ripa), bx(16, 14, 0, 32, 16, 16, M.tab(RP)), bx(-.2, 5, -.2, 32.2, 7, 16.2, MT), planta(TRIGO3, 5.4, 12, 8), planta(TRIGO3, 10.6, 12, 8), chapinha('trigo', '#3f6b33', m, 24, 6.4, 16.4));
     const fe = mk('fenov', (x, y, w, h, n) => lado(n) && (x === 2 || x === w - 3) ? S('#9b3b26', 1) : S('#c9a52a', [.66, .88, 1, 1.1][R1(x, y >> 1, 7) * 4 | 0])); g.add(bx(18, 16, 2, 26, 21, 8, fe), deita(fer('foice'), 25.5, 16.6, 11.4));
     return [g, () => {}];
   },
   rancher(m) {
-    const MT = M.metal(m), P = M.pedra('#7a7774'), boca = mk('bocav', (x, y, w, h, n) => { if (n !== 'front') return P(x, y, w, h, n); if (x > 2 && x < 13 && y > 3 && y < 11) return x === 3 || x === 12 || y === 4 ? S('#3a3634', 1) : hx(y > 8 ? ['#ff9a2e', '#ffd05a', '#e8651f'][R1(x, y, 4) * 3 | 0] : '#17100e'); return P(x, y, w, h, n); });
-    const g = grp(bx(0, 0, 0, 16, 2, 16, M.tab(EB)), bx(0, 2, 0, 16, 14, 16, boca), bx(0, 14, 0, 16, 16, 16, M.viga(EB)), bx(-.2, 12.4, -.2, 16.2, 14, 16.2, MT)), F = [0, 1, 2].map((i) => { const f = luz(-.7, 0, -.2, .7, 3, .2, i % 2 ? '#ffd05a' : '#ff8a22'); f.position.set(6 + i * 2, 4.8, 16.2); g.add(grp(f)); return f; });
-    for (const [x, z] of [[0, 0], [13, 0], [0, 13], [13, 13]]) g.add(bx(x, 16, z, x + 3, 28, z + 3, M.viga(EB)));
-    g.add(bx(3, 16, 3, 13, 16.4, 13, mk('grelhv', (x, y, w, h, n) => n !== 'top' || x % 2 ? S(FN, 1) : hx('#e8742a'))), bx(3, 25, 7.4, 13, 26.2, 8.6, M.metal(FN)), bx(0, 28, 0, 16, 30, 16, M.tab(TE)), bx(2, 30, 2, 14, 32, 14, M.tab(TE)));
+    const MT = M.metal(m), g = BASE.rancher(), pos = mk('posts', (x, y) => TOR(x, y)); g.add(bx(-.2, 14, -.2, 16.2, 15.6, 16.2, MT));
+    const F = [0, 1, 2].map((i) => { const f = luz(-.7, 0, -.2, .7, 2.6, .2, i % 2 ? '#ffd05a' : '#ff8a22'), p = grp(f); p.position.set(6 + i * 2, 2.6, 16.2); g.add(p); return f; });
+    for (const [x, z] of [[0, 0], [13, 0], [0, 13], [13, 13]]) g.add(bx(x, 16, z, x + 3, 28, z + 3, pos)); const cap = mk('capd', (x, y, w, h, n) => n === 'top' ? defum(x, y, 16, 16, 'top') : y === 0 || y === h - 1 ? TOR(y, x) : PEF(x, y));
+    g.add(bx(3, 16, 3, 13, 16.4, 13, mk('grelhv', (x, y, w, h, n) => n !== 'top' || x % 2 ? S(FN, 1) : hx('#e8742a'))), bx(3, 25, 7.4, 13, 26.2, 8.6, M.metal(FN)), bx(0, 28, 0, 16, 32, 16, cap));
     const C = [5.4, 10.6].map((x) => piv(g, x, 25, 8, at(fer('presunto', 2), 0, -4, 0)));
     const fum = [0, 1].map(() => { const q = new T.Mesh(new T.BoxGeometry(2, 2, 2), new T.MeshBasicMaterial({ color: '#c9c5be', transparent: true, opacity: .6 })); g.add(q); return q; });
     return [g, (t) => { F.forEach((f, i) => { f.scale.y = .7 + .5 * Math.abs(Math.sin(t * .33 + i * 1.9)); }); C.forEach((p, i) => { p.rotation.z = Math.sin(t * .07 + i) * .05; }); fum.forEach((q, i) => { const k = (t / 44 + i / 2) % 1; q.position.set(8 + Math.sin(i * 2 + k * 3), 33 + k * 8, 8); q.scale.setScalar(.6 + k); q.material.opacity = .6 * (1 - k); }); }];
   },
   fisherman(m) {
-    const D = '#7d5a32', MT = M.metal(m), adu = mk('aduv', (x, y, w, h, n) => !lado(n) ? S(D, .88) : x % 4 === 3 ? S(D, .55) : S(D, y === 0 ? 1.1 : R1(x >> 2, y >> 1, 3) < .3 ? .77 : R1(x, y, 5) < .2 ? .88 : 1)), agua = mk('aguab', (x, y) => S('#2f6fa8', (x + y * 2) % 7 === 0 ? 1.2 : R1(x >> 1, y, 3) < .3 ? .88 : 1)), corda = mk('corda', (x, y) => S('#a98b56', (x + y) % 3 === 0 ? .55 : (x + y) % 3 === 1 ? 1.1 : 1));
-    const g = grp(bx(0, 0, 0, 16, 2, 16, adu), bx(0, 2, 0, 2, 16, 16, adu), bx(14, 2, 0, 16, 16, 16, adu), bx(2, 2, 0, 14, 16, 2, adu), bx(2, 2, 14, 14, 16, 16, adu), bx(2, 2, 2, 14, 14, 14, agua), bx(-.2, 2.4, -.2, 16.2, 4, 16.2, MT), bx(-.2, 12, -.2, 16.2, 13.6, 16.2, MT), bx(-.4, 7.4, -.4, 16.4, 8.8, 16.4, corda)), p1 = piv(g, 7, 13, 7, at(fer('peixe', 2), 0, 1.6, 0, 0, .3, .2));
-    const va = piv(g, 14.4, 15, 14.4, bx(-.5, 0, -.5, .5, 12, .5, M.viga('#8f6138')), bx(-.4, 1.4, -1, .4, 3.4, -.5, M.metal(FN))); va.rotation.z = .22; g.add(bx(11.6, 17, 14.2, 11.8, 26.4, 14.4, M.chapa('#e9e9e4', 2)));
+    const MT = M.metal(m), a = aduela(0), agua = mk('aguab', (x, y) => S('#2f6fa8', (x + y * 2) % 7 === 0 ? 1.2 : R1(x >> 1, y, 3) < .3 ? .88 : 1)), lad = mk('barl', (x, y, w, h, n) => lado(n) ? a(x, y, w, h, n) : S(ES, x % 4 === 3 ? .66 : 1));
+    const g = grp(bx(0, 0, 0, 16, 16, 2, lad), bx(0, 0, 14, 16, 16, 16, lad), bx(0, 0, 2, 2, 16, 14, lad), bx(14, 0, 2, 16, 16, 14, lad), bx(2, 0, 2, 14, 14, 14, agua), bx(-.2, 1.8, -.2, 16.2, 4.2, 16.2, MT), bx(-.2, 11.6, -.2, 16.2, 13.8, 16.2, MT)), p1 = piv(g, 7, 13, 7, at(fer('peixe', 2), 0, 1.6, 0, 0, .3, .2));
+    g.add(chapinha('peixe', '#28507a', m, 8, 7.8, 16.5)); const va = piv(g, 14.4, 15, 14.4, bx(-.5, 0, -.5, .5, 12, .5, M.viga('#8f6138')), bx(-.4, 1.4, -1, .4, 3.4, -.5, M.metal(FN))); va.rotation.z = .22; g.add(bx(11.6, 17, 14.2, 11.8, 26.4, 14.4, M.chapa('#e9e9e4', 2)));
     return [g, (t) => { p1.position.y = 13.6 + Math.sin(t * .12); p1.rotation.y = Math.sin(t * .1) * .25; }];
   },
   miner(m) {
-    const P = M.pedra('#7a7774'), MT = M.metal(m), brasa = mk('brasa', (x, y) => hx(['#ff9a2e', '#ffd05a', '#c8431a', '#3a2622', '#e8651f'][R1(x, y, 4) * 5 | 0])), topo = mk('tampov', (x, y, w, h, n) => n === 'top' ? S(AC, x < 1 || y < 1 ? 1.2 : x > w - 2 || y > h - 2 ? .66 : (x === 2 || x === w - 3 || y === 2 || y === h - 3) ? .77 : R1(x, y, 3) < .2 ? .88 : 1) : S(AC, y === 0 ? 1.2 : .77));
-    const g = grp(bx(0, 0, 0, 16, 11, 16, P), bx(-.2, 5, -.2, 16.2, 7, 16.2, MT), bx(0, 11, 0, 16, 16, 2, P), bx(0, 11, 14, 16, 14, 16, P), bx(0, 11, 2, 2, 14, 14, P), bx(14, 11, 2, 16, 14, 14, P), bx(2, 11, 2, 14, 12.4, 14, brasa)), F = [0, 1, 2].map((i) => { const f = grp(luz(-.8, 0, -.8, .8, 3, .8, '#ff8a22'), luz(-.4, 0, -.9, .4, 1.8, .9, '#ffd05a')); f.position.set(5 + i * 3, 12.2, 6 + i % 2 * 3); g.add(f); return f; });
-    g.add(bx(16, 0, 0, 32, 2, 16, P), bx(16.5, 2, .5, 31.5, 13, 15.5, M.tab(TE)), ...[[16, 0], [29.5, 0], [16, 13.5], [29.5, 13.5]].map(([x, z]) => bx(x, 2, z, x + 2.5, 13, z + 2.5, M.viga(EB))), bx(16, 13, 0, 32, 16, 16, topo), chapinha('picareta', '#3c3b42', m, 24, 7.4, 15.8), deita(fer('picareta'), 22, 16.6, 8), bx(26.6, 16, 3, 30.6, 20, 7, mk('mincv', (x, y) => { const r = R1(x, y, 3, 5); return r < .36 ? S('#d8a37a', r < .15 ? 1.2 : .88) : S('#7d7c7a', r > .7 ? .77 : 1); })));
+    const MT = M.metal(m), P = M.pedra('#7a7774'), brasa = mk('brasa', (x, y) => hx(['#ff9a2e', '#ffd05a', '#c8431a', '#3a2622', '#e8651f'][R1(x, y, 4) * 5 | 0])), g = BASE.miner();
+    const forno = mk('fornm', (x, y, w, h, n) => n === 'front' && x > 3 && x < 12 && y > 3 && y < 10 ? (x === 4 || x === 11 || y === 4 ? S('#3a3634', 1) : y > 7 ? brasa(x, y) : hx('#17100e')) : P(x, y, w, h, n));
+    g.add(bx(16, 0, 0, 32, 12, 16, forno), bx(16, 12, 0, 32, 16, 2, tampo), bx(16, 12, 14, 32, 16, 16, tampo), bx(30, 12, 2, 32, 16, 14, tampo), bx(16, 12, 2, 18, 16, 14, tampo), bx(18, 12, 2, 30, 13.6, 14, brasa), bx(-.2, 11, -.2, 32.2, 12.6, 16.2, MT));
+    const F = [0, 1, 2].map((i) => { const f = grp(luz(-.8, 0, -.8, .8, 3, .8, '#ff8a22'), luz(-.4, 0, -.9, .4, 1.8, .9, '#ffd05a')); f.position.set(21 + i * 3, 13.4, 6 + i % 2 * 3); g.add(f); return f; });
+    g.add(deita(fer('picareta'), 6.4, 16.6, 8), bx(10.6, 16, 3, 14.6, 20, 7, mk('mincv', (x, y) => { const r = R1(x, y, 3, 5); return r < .36 ? S('#d8a37a', r < .15 ? 1.2 : .88) : S('#7d7c7a', r > .7 ? .77 : 1); })));
     return [g, (t) => { F.forEach((f, i) => { f.scale.y = .7 + .5 * Math.abs(Math.sin(t * .3 + i * 2)); }); }];
   },
   lumberjack(m) {
-    const CASC = '#5a4427', MI = '#b8925a', MT = M.metal(m), g = grp(bx(1, 0, 1, 15, 12, 15, M.tronco(CASC, MI)), bx(.8, 8, .8, 15.2, 10, 15.2, MT), at(fer('machado', 1.4), 9.4, 16.8, 8, 0, 0, -.62));
-    for (const x of [20, 40]) g.add(bx(x, 0, 1, x + 4, 2, 15, M.viga(EB)), bx(x, 2, 6, x + 4, 5, 10, M.viga(EB)), bx(x, 5, 2, x + 4, 7, 14, M.viga(EB)), bx(x, 7, 1.6, x + 4, 10, 3.6, M.viga(EB)), bx(x, 7, 12.4, x + 4, 10, 14.4, M.viga(EB)));
-    g.add(bx(24, 2, 7, 40, 4, 9, M.viga(AB)), at(gb(8.4, 31, 8.4, M.tronco(CASC, MI)), 32, 11.2, 8, 0, 0, Math.PI / 2));
-    const ser = piv(g, 32, 17, 8, at(extr(17, 9, (x, y) => y === 7 ? S('#c4c6cc', x % 2 ? .88 : 1.1) : y === 8 ? x % 2 && x > 1 && x < 15 ? S('#8d8f96', 1) : 0 : y === 3 ? x > 1 && x < 15 ? S(AB, 1) : 0 : x < 2 || x > 14 ? S(EB, y % 3 ? 1.1 : .77) : 0, 1), 0, 0, 0, 0, Math.PI / 2));
+    const CASC = '#5a4427', MI = '#b8925a', MT = M.metal(m), g = BASE.lumberjack(); g.add(bx(-.2, 11, -.2, 16.2, 12.6, 16.2, MT), deita(fer('machado', 1.4), 8, 16.7, 8));
+    for (const x of [20, 41]) g.add(bx(x, 0, 1, x + 4, 2, 15, madf), bx(x, 2, 5, x + 4, 5, 11, madf), bx(x, 5, 2, x + 4, 7, 14, tampo), bx(x, 7, 1.6, x + 4, 10, 3.6, tampo), bx(x, 7, 12.4, x + 4, 10, 14.4, tampo), bx(x - .2, 8, 1.4, x + 4.2, 9, 3.8, MT), bx(x - .2, 8, 12.2, x + 4.2, 9, 14.6, MT));
+    g.add(bx(16, 2, 7, 45, 4, 9, madf), at(gb(8.4, 30, 8.4, M.tronco(CASC, MI)), 32.4, 11.2, 8, 0, 0, Math.PI / 2));
+    const ser = piv(g, 32.4, 17, 8, at(extr(17, 9, (x, y) => y === 7 ? S('#c4c6cc', x % 2 ? .88 : 1.1) : y === 8 ? x % 2 && x > 1 && x < 15 ? S('#8d8f96', 1) : 0 : y === 3 ? x > 1 && x < 15 ? S(AB, 1) : 0 : x < 2 || x > 14 ? S(FR, y % 3 ? 1.1 : .77) : 0, 1), 0, 0, 0, 0, Math.PI / 2));
     return [g, (t) => { ser.position.z = 8 + Math.sin(t * .28) * 3; }];
   }
 };
 // ---- palco: uma cena, foto parada para cada bancada e a escolhida ao vivo
 let R, cena, cam, vivo = null, giro = -.5, tempo = 6, ult = 0, visto = true, suj = true, ro; const cv = document.createElement('canvas'), FT3 = {}; cv.className = 'cv3'; cv.setAttribute('role', 'img');
 const EB1 = self.BST = { b: 'farmer', nv: 1, s: 'u0' };
-const novo = (id, nv) => { const [g, q] = MOD[id](METB[nv][1]), p = grp(g), B = BANC[id]; g.position.set(-B.w * 8, 0, -8); p.q = q; return p; };
+const novo = (id, nv) => { const [g, q] = nv < 0 ? [BASE[id](), () => {}] : MOD[id](METB[nv][1]), p = grp(g), B = BANC[id]; g.position.set(nv < 0 ? -8 : -B.w * 8, 0, -8); p.q = q; return p; };
 const solta = (o) => { o.removeFromParent(); o.traverse((x) => { if (x.geometry && x.geometry !== CUBO) x.geometry.dispose(); }); };
 function ligar() { R = new T.WebGLRenderer({ canvas: cv, alpha: true, antialias: true, preserveDrawingBuffer: true }); R.outputColorSpace = T.LinearSRGBColorSpace; cena = new T.Scene(); cena.add(new T.AmbientLight(0xffffff, 1.75)); const l = new T.DirectionalLight(0xffffff, 1.7); l.position.set(-.45, 1, .85); cena.add(l); cam = new T.PerspectiveCamera(18, 1, 10, 2000);
   let px = null; cv.onpointerdown = (e) => { px = e.clientX; cv.setPointerCapture(e.pointerId); }; cv.onpointermove = (e) => { if (px === null) return; giro += (e.clientX - px) * .01; px = e.clientX; suj = true; }; cv.onpointerup = cv.onpointercancel = () => { px = null; };
@@ -112,7 +127,7 @@ self.pousarBanc = () => { const v = document.querySelector('#bancadas .visb'); i
 self.bancEm = (t, g) => { tempo = t; giro = g ?? giro; quadro3(); };
 self.bancadasHTML = () => { const id = EB1.b, B = BANC[id];
   return `<section class="pn"><h2>Bancadas</h2><div class="lbn">${Object.entries(BANC).map(([k, b]) => `<button type="button" data-a="banc|b|${k}" aria-pressed="${k === id}"><img alt="" src="${fotoBanc(k, 1)}"><span>${b.t}</span><small>${b.w} x ${b.h}</small></button>`).join('')}</div>
-  <div class="banq"><div><div class="visb"></div><h3 translate="no">${B.n}</h3><p>${B.d}</p><p class="nota">Blocos: ${B.w} de largura, ${B.h} de altura. Arraste para girar.</p><p>Metal por nível</p><div class="fila">${METB.map(([n, c], i) => btn(`<i class="cor" style="background:${c}"></i>${n}`, 'banc|nv|' + i, EB1.nv === i)).join('')}</div></div>
-  <div>${invHTML(id, B.n, `Nível ${EB1.nv + 1}`)}<div class="fila">${btn('Configurar trabalho', 'tela|' + B.tela)}${btn('Inventário do soldado', 'tela|equipamento')}</div></div></div></section>`; };
+  <div class="banq"><div><div class="visb"></div><h3 translate="no">${B.n}</h3><p>${B.d}</p><p class="nota">${EB1.nv < 0 ? 'É daqui que ela nasce. Arraste para girar.' : `Blocos: ${B.w} de largura, ${B.h} de altura. Arraste para girar.`}</p><p>Do bloco do jogo até o nível 5</p><div class="fila">${btn('Bloco comum', 'banc|nv|-1', EB1.nv < 0)}${METB.map(([n, c], i) => btn(`<i class="cor" style="background:${c}"></i>${n}`, 'banc|nv|' + i, EB1.nv === i)).join('')}</div></div>
+  <div>${invHTML(id, B.t, `Nível ${Math.max(0, EB1.nv) + 1}`)}<div class="fila">${btn('Configurar trabalho', 'tela|' + B.tela)}${btn('Inventário do soldado', 'tela|equipamento')}</div></div></div></section>`; };
 ACAO.banc = (k, v) => { EB1[k] = k === 'nv' ? +v : v; };
 }
